@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>JS FOR ERROR HANDALING  </h2>
+    <p>this demostrate how to use<u>catch</u> using js</p>
+    <p id="error_message">
+    </p>
+    <script>
+        try {
+            addalert("welcome guest!");
+        }
+        catch(err) {
+            documnet.getElementById("error_message").innerHTML= err.message;
+        }
+    </script>
+    
+</body>
+</html>
